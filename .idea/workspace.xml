@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7f5df41b-365a-45de-a869-ce7ae9dc23c5" name="更改" comment="second" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="useMavenConfig" value="true" />
+      </MavenGeneralSettings>
+    </option>
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="workspaceImportEnabled" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="32S4bF0YzKtLLDzaVc6TpBU19wl" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "last_opened_file_path": "E:/Personal_projects/java/InfiniteChat",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "模块",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.33563218",
+    "spring.configuration.checksum": "bdd2ceb275c3e39fbbad3bc02ab1adf7",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Spring Boot.RealTimeCommunicationServiceApplication">
+    <configuration name="AuthenticationServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="AuthenticationService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.wuxi.infinitechat.authenticationservice.AuthenticationServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ContactServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="ContactService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.shanyangcode.infinitechat.ContactService.ContactServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GateWayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="gateWay" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.shanyangcode.infinitechat.gateway.GateWayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MessagingServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="MessagingService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.shanyangcode.infinitechat.messagingservice.MessagingServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MomentServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="MomentService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.shanyangcode.infinitechat.momentservice.MomentServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OfflineDataStoreApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="OfflineDataStore" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.shanyangcode.offlinedatastore.OfflineDataStoreApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RealTimeCommunicationServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="RealTimeCommunicationService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.wuxi.infinitechat.realtimecommunicationservice.RealTimeCommunicationServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="7f5df41b-365a-45de-a869-ce7ae9dc23c5" name="更改" comment="" />
+      <created>1757400712291</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757400712291</updated>
+      <workItem from="1757400714114" duration="445000" />
+      <workItem from="1757402255868" duration="1677000" />
+      <workItem from="1757407410774" duration="724000" />
+      <workItem from="1757408797742" duration="33000" />
+      <workItem from="1757409669892" duration="24000" />
+      <workItem from="1757441862037" duration="48000" />
+      <workItem from="1757481527710" duration="4175000" />
+      <workItem from="1757570416975" duration="534000" />
+      <workItem from="1757582127864" duration="627000" />
+      <workItem from="1757599420760" duration="594000" />
+      <workItem from="1757647628631" duration="1099000" />
+      <workItem from="1757653251032" duration="2351000" />
+      <workItem from="1757679283482" duration="4575000" />
+      <workItem from="1758027637538" duration="5255000" />
+      <workItem from="1758076099523" duration="22586000" />
+      <workItem from="1758168123227" duration="24285000" />
+      <workItem from="1758254411805" duration="2444000" />
+      <workItem from="1758267670487" duration="633000" />
+      <workItem from="1758275259407" duration="2375000" />
+      <workItem from="1758349277097" duration="6000" />
+      <workItem from="1758387687889" duration="1205000" />
+      <workItem from="1758430887792" duration="6214000" />
+      <workItem from="1758528903524" duration="4904000" />
+      <workItem from="1758795723097" duration="413000" />
+      <workItem from="1759457702619" duration="2218000" />
+    </task>
+    <task id="LOCAL-00001" summary="first">
+      <created>1759457749374</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759457749374</updated>
+    </task>
+    <task id="LOCAL-00002" summary="first">
+      <created>1759458235629</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1759458235629</updated>
+    </task>
+    <task id="LOCAL-00003" summary="first">
+      <created>1759458379986</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1759458379986</updated>
+    </task>
+    <task id="LOCAL-00004" summary="first">
+      <created>1759458730552</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1759458730552</updated>
+    </task>
+    <task id="LOCAL-00005" summary="second">
+      <created>1759459478685</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1759459478685</updated>
+    </task>
+    <task id="LOCAL-00006" summary="second">
+      <created>1759459534462</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1759459534462</updated>
+    </task>
+    <task id="LOCAL-00007" summary="second">
+      <created>1759459605177</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1759459605177</updated>
+    </task>
+    <task id="LOCAL-00008" summary="second">
+      <created>1759459814236</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1759459814236</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
+    <option name="CHECK_NEW_TODO" value="false" />
+    <MESSAGE value="first" />
+    <MESSAGE value="second" />
+    <option name="LAST_COMMIT_MESSAGE" value="second" />
+  </component>
+</project>
